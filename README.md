@@ -1,3 +1,5 @@
+> **Archived.** fmm was a good idea at the time. I no longer need it, because agents have become much more capable.
+
 # fmm — Frontmatter Matters
 
 **Structural intelligence for codebases.**
